@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS ZERO",
+  "description": "Personal agentic AI assistant with persistent memory, document management, voice interface, and local-first storage.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
